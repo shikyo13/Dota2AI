@@ -212,7 +212,6 @@ jmz_func.lua
 
 ## Operational Notes
 
-- Read `campaign.md` before resuming this work.
 - Do not run builds for docs-only edits unless requested.
 - Use `docs/PATCH_UPDATE_GUIDE.md` for patch update work.
 - Use `docs/BOT_API_REFERENCE.md` for Dota bot API questions.
