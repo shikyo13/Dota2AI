@@ -4,7 +4,7 @@ This repo uses a tiered documentation route for agent work.
 
 Start with:
 
-1. `campaign.md`
+1. `../Dota2AI-notes/campaign.md` (private notes, if present)
 2. `AGENTS.md`
 3. `docs/_index.md`
 4. `docs/tier1-quickref.md`
@@ -20,4 +20,4 @@ Use the deeper docs by task:
 |Bot scripting API|`docs/BOT_API_REFERENCE.md`|
 |Generated source ledgers|`docs/data/_index.md`|
 
-Keep this file as a router only. Put durable project knowledge in `docs/` and active work state in `campaign.md`.
+Keep this file as a router only. Put durable project knowledge in `docs/` and active work state in the private notes (`../Dota2AI-notes/campaign.md`).

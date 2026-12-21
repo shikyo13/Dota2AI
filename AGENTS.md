@@ -4,7 +4,7 @@ This is Tier 0 for the Dota2AI bot script. Keep it short and route into the tier
 
 ## Required Start
 
-1. Read `campaign.md` if it exists.
+1. Read the work state in `../Dota2AI-notes/campaign.md` (private notes) if it exists.
 2. Read `docs/_index.md`.
 3. Read `docs/tier1-quickref.md`.
 4. Use the routing table below for deeper context.
@@ -28,7 +28,4 @@ These docs now live in the isolated worktree branch `codex/oha-improvements-2026
 ## Rules
 
 - Documentation-only changes do not require builds unless the user asks.
-- Keep markdown table separators minimal, for example `|-|-|`.
-- Do not use em dash characters.
-- Do not add box-drawing tables.
 - For TypeScript-owned Lua output, edit TypeScript first and regenerate Lua only when behavior changes require it.
